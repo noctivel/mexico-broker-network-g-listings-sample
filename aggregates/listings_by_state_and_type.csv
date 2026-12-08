@@ -1,0 +1,28 @@
+state_code,state,property_type,listings
+01,Aguascalientes,Casa,58
+01,Aguascalientes,Terreno,34
+01,Aguascalientes,Departamento,20
+01,Aguascalientes,Local comercial,10
+01,Aguascalientes,Oficina,7
+01,Aguascalientes,Edificio,4
+01,Aguascalientes,Bodega / Nave industrial,2
+01,Aguascalientes,Hotel,1
+01,Aguascalientes,Rancho / Finca,1
+14,Jalisco,Terreno,449
+14,Jalisco,Casa,340
+14,Jalisco,Departamento,313
+14,Jalisco,Local comercial,49
+14,Jalisco,Oficina,26
+14,Jalisco,Edificio,3
+14,Jalisco,Bodega / Nave industrial,1
+14,Jalisco,Hotel,1
+14,Jalisco,Rancho / Finca,1
+22,Querétaro,Casa,699
+22,Querétaro,Terreno,549
+22,Querétaro,Departamento,344
+22,Querétaro,Local comercial,95
+22,Querétaro,Oficina,39
+22,Querétaro,Bodega / Nave industrial,27
+22,Querétaro,Edificio,4
+22,Querétaro,Otro,1
+22,Querétaro,Rancho / Finca,1
